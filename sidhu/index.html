@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Music</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+audio::-webkit-media-controls-panel
+{
+background-color:white;
+width:300px;
+height:60px;
+}
+#navbar
+{
+width:1300px;
+height:40px;
+background-color:black;
+opacity:0.6;
+margin:0px;
+}
+#navbar #left
+{
+height:40px;
+width:700px;
+color:white;
+float:left;
+background-color:re;
+font-family:arial;
+margin-left:25px;
+}
+#navbar #left ul
+{
+list-style:none;
+}
+#navbar #left li
+{
+display:inline-block;
+}
+#navbar #left a
+{
+color:white;
+text-decoration:none;
+font-size-adjust:arial;
+padding:22px;
+transition:1s;
+}
+#navbar #left a:hover
+{
+border-radius:42px;
+background-color:#3fbfec;
+}
+#navbar #right
+{
+height:40px;
+width:150px;
+float:right;
+background-color:yello;
+}
+#navbar #right img
+{
+height:30px;
+width:40px;
+margin-top:7px;
+transition:0s;
+}
+#navbar #right img:hover
+{
+background-color:blue;
+}
+#header
+{
+height:6in;
+width:1300px;
+background-color:yello;
+margin:0px;
+}
+#header #nav
+{
+height:1in;
+width:1300px;
+background-color:none;
+margin:0 auto;
+}
+#header #nav h1
+{
+color:white;
+font-weight:;
+font-size:80px;
+}
+#header #myVideo 
+{
+position: fixed;
+right: 0;
+bottom: 0;
+min-width:1300px; 
+min-height:5in;
+z-index:-1;
+}
+#album
+{
+width:1300px;
+height:9in;
+background-color:white;
+margin:0px;
+}
+#album #left
+{
+width:600px;
+height:6in;
+margin-top:50px;
+margin-left:30px;
+background-color:yello;
+float:left;
+}
+#album #left img
+{
+width:100%;
+height:100%;
+transition:3s;
+}
+#album #left img:hover
+{
+width:80%;
+height:80%;
+margin-top:42px;
+margin-left:42px;
+border-radius:32px;
+}
+#album #left h2
+{
+color:grey;
+}
+#album #left p
+{
+font-size:20px;
+}
+#album #right
+{
+width:600px;
+height:6in;
+background-color:yello;
+float:right;
+margin-top:50px;
+margin-right:30px;
+}
+.musics
+{
+height:70px;
+width:550px;
+margin-top:8px;
+background-color:blac;
+border:30px;
+}
+.musics:hover
+{
+background-color:black;
+}
+#music
+{
+width:1300px;
+height:4in;
+background-color:gree;
+margin:0px;
+}
+#music h1
+{
+color:white;
+font-size:100px;
+}
+#music p
+{
+margin-left:50px;
+color:white;
+font-size:40px;
+}
+#history
+{
+width:1300px;
+height:10in;
+background-color:whit;
+margin:0px;
+}
+#history #part
+{
+height:4in;
+width:400px;
+display:inline-block;
+float:left;
+margin-left:22px;
+background-color:blac;
+}
+#history #part img
+{
+width:90%;
+height:90%;
+transition:2s;
+}
+#history #part img:hover
+{
+width:80%;
+height:80%;
+box-shadow:;
+margin-top:42px;
+margin-left:42px;
+border-radius:102px;
+}
+#history #part1
+{
+width:300px;
+height:100px;
+display:inline-block;
+float:left;
+margin-left:110px;
+font-size:30px;
+color:white;
+}
+#history #part2
+{
+width:300px;
+height:100px;
+display:inline-block;
+float:left;
+margin-left:120px;
+font-size:30px;
+color:white;
+}
+#family
+{
+height:10in;
+width:1300px;
+background-color:white;
+}
+#family img
+{
+height:6in;
+margin-top:10px;
+margin-left:;
+}
+#family h1
+{
+font-size:70px;
+color:black;
+}
+#family h2
+{
+font-size:30px;
+color:black;
+}
+#family p
+{
+font-size:25px;
+color:black;
+}
+#sidhu
+{
+width:1300px;
+height:9in;
+background-color:gree;
+}
+#sidhu h1
+{
+font-size:60px;
+color:white;
+}
+#sidhu #left
+{
+width:600px;
+height:7.5in;
+margin-left:45px;
+background-color:yello;
+float:left;
+}
+#sidhu #left h2
+{
+margin-left:12px;
+color:white;
+font-size:35px;
+}
+#sidhu #left p
+{
+margin-left:12px;
+color:white;
+font-size:30px;
+}
+#sidhu #right
+{
+width:550px;
+height:4in;
+background-color:re;
+float:right;
+}
+#sidhu #right img
+{
+height:3.6in;
+margin-left:70px;
+margin-top:20px;
+}
+.mapouter
+{
+position:relative;
+text-align:right;
+height:603px;
+width:1300px;
+}
+.gmap_canvas 
+{
+overflow:hidden;
+background:none!important;
+height:603px;
+width:1300px;
+}
+#us
+{
+width:1300px;
+height:4in;
+background-color:blac;
+}
+.icon-bar
+{
+top:50%;
+background-color:blac;
+width:1000px;
+margin-left:0px;
+transform:translate(20%,60%);
+}
+.icon-bar a
+{
+display:inline-block;
+text-align:;
+padding:16px;
+color:red;
+transition: all 0.3s ease;
+font-size:80px;
+}
+.mobile
+{
+color:red;
+}
+.fa-headphones
+{
+color:red;
+margin-left:200px;
+}
+.fa-download
+{
+color:red;
+margin-left:200px;
+}
+#us h3
+{
+color:white;
+display:inline-block;
+font-size:25px;
+margin-left:-30px;
+}
+#us h4
+{
+color:white;
+display:inline-block;
+font-size:25px;
+margin-left:80px;
+}
+#us h5
+{
+color:white;
+display:inline-block;
+font-size:25px;
+margin-left:120px;
+}
+#Request
+{
+background-color:gree;
+width:1300px;
+height:6in;
+color:white;
+
+}
+#Request h1
+{
+margin-left:45px;
+font-size:60px;
+}
+#Request p
+{
+margin-left:45px;
+font-size:22px;
+}
+#Request input[type="text"]
+{
+width:1200px;
+height:60px;
+margin-left:45px;
+padding-left:14px;
+font-size:18px;
+background-color:#D3D3D3;
+border:none;
+}
+#Request input[type="text"]:focus
+{
+outline:none;
+}
+#Request input[type="mail"]
+{
+width:600px;
+height:60px;
+padding-left:14px;
+font-size:18px;
+margin-left:45px;
+background-color:#D3D3D3;
+border:none;
+}
+#Request input[type="mail"]:focus
+{
+outline:none;
+}
+#Request input[type="number"]
+{
+margin-left:5px;
+width:550px;
+height:60px;
+margin-left:45px;
+padding-left:1px;
+font-size:18px;
+background-color:#D3D3D3;
+border:none;
+}
+#Request input[type="number"]:focus
+{
+outline:none;
+}
+#Request textarea
+{
+width:1200px;
+height:60px;
+font-size:18px;
+margin-left:45px;
+background-color:#D3D3D3;
+padding-left:14px;
+border:none;
+}
+#Request textarea:focus
+{
+outline:none;
+}
+#Request input[type="button"]
+{
+width:180px;
+height:60px;
+padding-left:14px;
+font-size:18px;
+background-color:black;
+color:white;
+border:none;
+transition:1s;
+}
+#Request input[type="button"]:hover
+{
+background-color:purple;
+color:white;
+}
+#foot
+{
+width:1300px;
+height:1.5in;
+border-top:4px solid red;
+background-color:#343839;
+}
+#foot #parts
+{
+width:400px;
+height:2in;
+background-color:re;
+display:inline;
+}
+#foot #parts img
+{
+height:50px;
+width:50px;
+transition:1s;
+border-radius:20px;
+margin-top:30px;
+}
+#foot #parts img:hover
+{
+background-color:red;
+}
+#foot #parts p
+{
+color:white;
+}
+</style>
+</head>
+<body>
+<div id="navbar">
+	<div id="left">
+		<ul>
+		<li><a href="">HOME</a></li>
+		<li><a href="">ABOUT</a></li>
+		<li><a href="">FAMILY</a></li>
+		<li><a href="">LIFE</a></li>
+		<li><a href="">CONTECT</a></li>
+		</ul>
+	</div>
+	<div id="right">
+	<img src="images/face.png" id="image">
+	<img src="images/instagram.png">
+	<img src="images/twitter.png">
+	</div>
+</div>
+<div id="header">
+	<div id="nav">
+	<center><h1><u><b>SIDHU MOOSEWALA</b></u></h1></center>
+	</div>
+	<video autoplay muted loop id="myVideo">
+		<source src="./images/sidhu.mp4" type="video/mp4">
+		Your browser does not support HTML5 video.
+	</video>
+</div>
+<div id="album">
+	<div id="left">
+	 <center>
+		<img src="images/14.jpg">
+		<h1>Shubhdeep Singh Sidhu</h1>
+		<h2>(11 June 1993 – 29 May 2022)</h2>
+		<p>An Indian rapper, singer and songwriter.He worked predominantly<br>in Punjabi-language music and cinema.</p>
+	 </center>
+	</div>
+<center><div id="right">
+		<audio controls autoplay class="musics">
+		<source src="./music1/295.mp3" type="audio/ogg">
+		<source src="./music1/295.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+		<audio controls autoplay class="musics">
+		<source src="./music1/chorni.mp3" type="audio/ogg">
+		<source src="./music1/chorni.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+		<audio controls autoplay class="musics">
+		<source src="./music1/dollar.mp3" type="audio/ogg">
+		<source src="./music1/dollar.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+		<audio controls autoplay class="musics">
+		<source src="./music1/goat.mp3" type="audio/ogg">
+		<source src="./music1/goat.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+		<audio controls autoplay class="musics">
+		<source src="./music1/hurts.mp3" type="audio/ogg">
+		<source src="./music1/hurts.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+		<audio controls autoplay class="musics">
+		<source src="./music1/so.mp3" type="audio/ogg">
+		<source src="./music1/so.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+		<audio controls autoplay class="musics">
+		<source src="./music1/you.mp3" type="audio/ogg">
+		<source src="./music1/you.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio></center>
+	</div></center>
+</div>
+<div id="music">
+	<center><h1>Music An Art...</h1>
+	<p>Music is an art form and cultural activity whose medium is sound organized in time.<br>The common elements of music are pitch, rhythm, dynamics and the sonic qualities of timbre and texture.</p>
+	</center>
+</div>
+<div id="history">
+	<center><div id="part">
+		<img src="images/s1.jpg">
+	</div>
+	<div id="part">
+		<img src="images/s6.jpg">
+	</div>
+	<div id="part">
+		<img src="images/s3.jpg">
+	</div></center>
+	<div id="part1">
+		<h3>Celebrity Killer</h3>
+	</div>
+	<div id="part1">
+		<h3>It's All About You</h3>
+	</div>
+	<div id="part1">
+		<h3>Tibbeyan Da Putt</h3>
+	</div>
+	<center><div id="part">
+		<img src="images/s2.jpg">
+	</div>
+	<div id="part">
+		<img src="images/s4.jpg">
+	</div>
+	<div id="part">
+		<img src="images/s5.jpg">
+	</div></center>
+	<div id="part2">
+		<h3>Burberry</h3>
+	</div>
+	<div id="part2">
+		<h3>Dollar</h3>
+	</div>
+	<div id="part2">
+		<h3>Mera Na</h3>
+	</div>
+</div>
+<div id="family">
+	<center><img src="images/fa.jpg">
+	<h1><u>Family</u></h1>
+	<h2>His father was <u>Balkaur Singh</u> and his mother was <u>Charan Kaur.</u></h2>
+	<p>Shubhdeep Singh Sidhu was born in the village of Moosa in the Mansa district of Punjab, India to a Jat Sikh family.</p>
+</center></div>
+<div id="sidhu">
+	<center><h1><u>Life Style</u></h1></center>
+	<div id="left">
+		<h2>Shubhdeep Singh Sidhu was born in the <u>village of Moosa</u> in the Mansa district of <u>Punjab</u>, India to a <u>Jat Sikh </u>family.</h2>
+		
+		<p>He began his career in 2016 as a songwriter for the song "License" by Ninja, and as <u>lead artist in 2017</u> with Gurlez Akhtar for a duet song, "G Wagon". Following his debut, he collaborated with Brown Boyz for various tracks. His tracks peaked on the <u>UK Asian Music chart</u>. His song "Bambiha Bole" was among the top five on the Global YouTube music chart. In 2021, <u>he released Moosetape</u>, tracks from which charted globally including on the <u>Billboard Global 200</u>, Billboard Global Excl.<u> US, Canadian Hot 100, UK Asian, and New Zealand Hot charts</u>. He has the <u>most number-one singles on the Billboard India Songs chart.</u></p>
+	</div>
+	<div id="right">
+		<img src="images/l1.jpg">
+	</div>
+</div>
+<div class="mapouter"><div class="gmap_canvas"><iframe width="1302" height="603" id="gmap_canvas" src="https://maps.google.com/maps?q=moosa&t=&z=12&ie=UTF8&iwloc=&output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe><a href="https://2yu.co">2yu</a><br><a href="https://embedgooglemap.2yu.co">html embed google map</a></div></div>
+<div id="us">
+	<div class="icon-bar">
+		<a href="#" class="phone">
+		<i class="fa fa-mobile"></i>
+		<i class="fa fa-headphones"></i>
+		<i class="fa fa-download"></i></a>
+		<br><h3>987-564-7123</h3><h4>Use Headphone</h4><h5>Sidhu Music</h5>
+	</div>
+</div>
+<div id="Request">
+	<h1>Request a call back</h1>
+	<p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or raThere are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or raThere are many variations of passages of Lorem.</p>
+		<table>
+			 <tr>
+			   <td><input type="text" name="t1" placeholder="Your Name"></td>
+			 </tr><br>
+			 <tr>
+			   <td><input type="mail" name="t2" placeholder="Email"><input type="number" name="t3" placeholder="Phone Number"></td>
+			 </tr>
+			 <br>
+			 <tr>
+			   <td><textarea placeholder="Message"></textarea></td>
+			 </tr><br>
+			 <tr>
+			   <td><center><input type="button" name="b1" value="SEND"></td>
+			 </center></tr><br>
+		</table>
+</div>
+<div id="foot">
+<div id="parts">
+		<center><img src="images/face.png">
+		<img src="images/instagram.png">
+		<img src="images/twitter.png">
+		<img src="images/g2.png">
+		<p>© Devloped by Prince Pandit.( INSTA I'd: Prince_pandit_1).</p>
+	</div>
+	</center>
+</div>
+</body>
+</html>
